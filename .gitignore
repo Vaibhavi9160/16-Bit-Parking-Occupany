@@ -1,0 +1,13 @@
+# Xilinx Vivado / XSim generated outputs
+*.jou
+*.log
+*.pb
+*.wdb
+*.str
+.Xil/
+xsim.dir/
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
